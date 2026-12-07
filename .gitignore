@@ -1,0 +1,11 @@
+# never commit game files or signing keys
+*.apk
+*.jks
+*.keystore
+libgame_arm32.so
+# build output
+build-*/
+ext/
+out/
+runtime/test/jvm/classes/
+__pycache__/
